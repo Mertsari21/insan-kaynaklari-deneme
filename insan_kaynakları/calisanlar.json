@@ -1,0 +1,80 @@
+{
+    "çalışan": [
+        "ahmet ali",
+        "fuat kahraman",
+        "hakan pehlivan",
+        "fırat kartal",
+        "selen şahin",
+        "melih özbey",
+        "betül konuk",
+        "mert miraç sarı",
+        "abdullah durdu",
+        "kerim ekmekçi",
+        "volkan erol"
+    ],
+    "departman": [
+        "kontrol elemanı",
+        "asistan",
+        "bilgi işlem",
+        "yazılım",
+        "insan kaynakları",
+        "bilgi işlem",
+        "insan kaynakları",
+        "yazılım",
+        "teknik servis",
+        "şoför",
+        "tercüman"
+    ],
+    "maaş": [
+        45900,
+        34900,
+        76000,
+        53000,
+        54000,
+        70000,
+        56800,
+        89000,
+        70555,
+        52000,
+        76000
+    ],
+    "semt": [
+        "beykoz",
+        "beykoz",
+        "çekmeköy",
+        "beykoz",
+        "maltepe",
+        "çekmeköy",
+        "beykoz",
+        "istanbul",
+        "çekmeköy",
+        "çekmeköy",
+        "çekmeköy"
+    ],
+    "yaş": [
+        23,
+        43,
+        31,
+        42,
+        25,
+        48,
+        36,
+        19,
+        18,
+        18,
+        18
+    ],
+    "puan": [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ]
+}
